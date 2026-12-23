@@ -1,4 +1,8 @@
-Rankquest Studio is a web based tool that you can use to benchmark search relevance metrics for your search APIs. You can try the [latest version here](https://rankquest.jillesvangurp.com).
+# Rankquest Studio
+
+Rankquest Studio is a browser-based tool for benchmarking the relevance of results from your search APIs.
+
+**I no longer maintain the Rankquest Studio UI.** I don't have the time to keep it up to date, and AI has made a dedicated UI like this redundant for me. You're welcome to fork the project and [try it locally](#development-and-running-rankquest-studio-locally).
 
 Learn how to [get started ](https://youtu.be/Nxr2UVs_n74?si=YKslAJbY7-BojcmB) with this short Youtube screen recording.
 
@@ -11,7 +15,6 @@ Rankquest Studio makes this easy by:
 - Providing a simple plugins to connect to your search API. Ranquest tests from the outside. If it returns a list of results, it can be tested.
 - Providing an easy to use UI to edit and rate your test cases. Add tags, descriptions, etc.
 - Using AI to help you generate test cases using simple prompts.
-- Making installation easy (there is none)
 - Using simple git friendly json files that you can import/export from the UI
 
 ## Why search relevance matters
@@ -23,11 +26,9 @@ Whichever solution you use, search relevancy is about delivering the best result
 
 Rankquest Studio helps you build a test suite of rated searches. A rated search is a search query and a list of results with ratings that determine how relevant each result is. To measure search quality, Rankquest Studio runs the queries against your search API and calculates various search relevance metrics using the results that come back and comparing those to your rated results. If a particular result with a high rating is missing or ranked low, that negatively affects the metrics and if they are where they should be the metrics go up.
 
-## Using Rankquest Studio is Easy
+## Using Rankquest Studio
 
-**Start optimizing your search ranking today**
-
-- Open [Rankquest Studio](https://rankquest.jillesvangurp.com). There is no installation or signup process. Of course, if you want to, you can also self host Rankquest Studio. All you need is a simple web server to host its files. There is no database, no server, etc. Everything happens in your browser. This makes Rankquest both very easy to use and very safe to use.
+- [Run Rankquest Studio locally](#development-and-running-rankquest-studio-locally) or [host the static files on your own web server](#deploying-to-a-webserver). The application runs in your browser.
 - Create a search plugin configuration for your search API or play with the **demo configurations** that come with Rankquest Studio.
 - Use the search tool to create some test cases. Enter your search and click the "Add Testcase" button to convert the results in a testcase. Tweak, tag, and edit them in the test cases screen.
 - Run and explore metrics for your test cases from the metrics screen. 
@@ -57,7 +58,7 @@ you can enforce these bu integrating [Rankquest CLI](https://github.com/jillesva
 - [A brief introduction](https://youtu.be/Nxr2UVs_n74?si=YKslAJbY7-BojcmB) - Youtube screen recording.
 - [What is Rankquest Studio](src/jsMain/resources/about.md) - An introduction to the features of Rankquest Studio that is also accessible from the app.
 - [Rankquest Studio - Removing Barriers to Search Quality Testing](https://www.jillesvangurp.com/blog/2023-11-18-rankquest-studio.html) - A longer article I wrote about Rankquest Studio.
-- [Release Notes](https://github.com/jillesvangurp/rankquest-studio/releases) - I push out new versions regularly.
+- [Release notes for past versions](https://github.com/jillesvangurp/rankquest-studio/releases)
 - [rankquest-core](https://github.com/jillesvangurp/rankquest-core) - The search metrics implementation used by Rankquest Studio.
 - [rankquest-cli](https://github.com/jillesvangurp/rankquest-cli) - Command line tool that lets you use your exported search configurations and test cases from the command line to run metrics. You can use this for example to integrate Rankquest Studio in your CI builds.
 - [MIT License](LICENSE.md) - This project is open source.
@@ -79,9 +80,7 @@ This is true regardless of whether you use Solr, Opensearch, Elasticsearch, one 
 
 Since Rankquest Studio runs in your browser without any server components, you are fully in control of your data. It never shares any of your data, metrics, etc. with any outside servers. All the json is stored in your browser's local storage. You can delete that at your discretion and you can export and import that as files from the application.
 
-## Support and Contributing
-
-If you wish to contribute to Rankquest Studio or have feature suggestions or change requests, that's great. Please use the issue tracker and we'll coordinate any changes there.
+## Search consulting
 
 I provide Rankquest Studio for free as open source mainly to promote my services as an independent search consultant. My main job is being the CTO for [FORMATION](https://tryformation.com). But I do occasionally still consult companies with their search challenges as a freelance consultant. If you need my help or support, please reach out via email (jilles AT jillesvangurp.com) and we can discuss how to improve search in your company.
 
